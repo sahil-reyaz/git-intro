@@ -117,4 +117,5 @@ It displays two main things:
 - To find a particular commit quickly.
 
 ![alt text](<Screenshot 2026-12-26 at 11.59.13 PM.png>)
-](<Screenshot 2026-12-26 at 11.56.27 PM.png>)
+![alt text](<Screenshot 2026-12-26 at 11.56.27 PM-1.png>)
+![alt text](<Screenshot 2026-12-26 at 11.57.48 PM.png>)
