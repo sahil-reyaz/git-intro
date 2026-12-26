@@ -91,3 +91,4 @@ How it works:
 3. The developer selects the required files.
 4. Git places those changes in the staging area.
 5. The selected changes become ready for committing
+![alt text](<Screenshot 2026-12-27 at 12.48.56 AM.png>)
