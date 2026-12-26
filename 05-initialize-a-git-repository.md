@@ -1,5 +1,4 @@
-Initializing a Git Repository – Detailed Notes
-GIT & GITHUB • THEORY NOTES • WITHOUT CODE
+
 1. Introduction
 Initializing a Git repository is the process of creating a new Git repository in a project folder.
 
